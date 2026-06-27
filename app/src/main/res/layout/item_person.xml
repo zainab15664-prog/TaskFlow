@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="6dp"
+    android:padding="16dp"
+    android:orientation="horizontal"
+    android:layoutDirection="rtl"
+    android:gravity="center_vertical"
+    android:background="#1E1E1E">
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="أحمد"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnPresent"
+        android:layout_width="90dp"
+        android:layout_height="45dp"
+        android:text="حضر"
+        android:layout_marginStart="8dp" />
+
+    <Button
+        android:id="@+id/btnAbsent"
+        android:layout_width="90dp"
+        android:layout_height="45dp"
+        android:text="غاب" />
+
+</LinearLayout>
